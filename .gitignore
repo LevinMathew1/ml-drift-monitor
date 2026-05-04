@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+artifacts/
+reports/
+*.pkl
+mlruns/
+wandb/
+.claude/
+CLAUDE.md
+*.log
+.DS_Store
